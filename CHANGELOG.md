@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d5b5d42] - 2026-12-24 15:24:49 IST
+
+- **Progression**: `f1fa183` --> `d5b5d42`
+- **Old Commit Hash**: `f1fa183`
+- **New Commit Hash**: `d5b5d42`
+- **Timestamp (IST)**: `2026-12-24 15:24:49 IST`
+- **Commit Message**: `feat(nursery): implement variety tracking, additions, sales, and offline storage`
+
+### Progression Summary
+Implemented the full Nursery Plant Count Flutter app with Plant and CountEntry models, offline-first shared_preferences storage, and fixed the late final _plants bug in NurseryProvider. Added add/edit/delete variety management, propagation additions, customer sales with oversell protection, physical count adjustments, live remaining stock preview, and report charts/ledger. Added web platform files, IMPLEMENTATION_PLAN.md, and unit/widget tests (flutter analyze: 0 issues, flutter test: 9/9 passed).
+
+### Keylogger Report
+setup/keylogger/Windows/klog.exe is not built or running on this machine (check.ps1 reported BUILT: no, RUNNING: no, LOGGING: no). The newest session log is 2026-12-24__14-25-24.log (0.1 KB, idle) from before this session began. Because the keylogger was not active during code generation, no live keystrokes matched commit d5b5d42.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
