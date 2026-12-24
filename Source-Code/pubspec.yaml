@@ -1,5 +1,5 @@
 name: nursery_plant_count
-description: Nursery Plant Count Management System
+description: Offline-first Flutter app to track nursery plant varieties, propagation additions, customer sales, and live remaining stock.
 publish_to: "none"
 version: 1.0.0+1
 
@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.3
 
 dev_dependencies:
   flutter_test:
